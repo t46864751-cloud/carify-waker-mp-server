@@ -15,7 +15,7 @@ const http = require('http');
 const { WebSocketServer } = require('ws');
 const crypto = require('crypto');
 
-const PORT = Number(process.env.PORT || 5000);
+const PORT = Number(process.env.SERVER_PORT || process.env.PORT || 3000);
 const HOST = '0.0.0.0';
 const MAX_PLAYERS = 6;          // free tier is 0.1 vCPU: cap the room
 const SNAP_DT = 0.05;           // expected snapshot period (20 Hz)
