@@ -3,7 +3,7 @@ type: web
 
 build:
   framework: auto
-  install: npm ci --omit=dev
+  install: npm install --omit=dev
 
 run:
   command: npm start
